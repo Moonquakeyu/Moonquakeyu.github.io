@@ -9,12 +9,6 @@ main:
   - title: "Publications"
     url: "/#publications"
 
-  - title: "Research"
-    url: "/#research"
-
-  - title: "Education"
-    url: "/#education"
-
   - title: "Experience"
     url: "/#experience"
 

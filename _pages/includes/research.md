@@ -1,23 +1,22 @@
 <span class="anchor" id="research"></span>
 # 🔬 Research
 
-## Industrial Intelligence and Evidence-Grounded Vision-Language Models
+## Medical AI and Digital Dentistry
+
+*Shanghai Ninth People's Hospital, Shanghai Jiao Tong University. Research collaboration since May 2026, Research Assistant since Sep 2026.*
+
+- Co-developing **RePlan3D** and **SafePlan3D**, two multimodal AI systems for digital dentistry.
+- Developing AI agents that help clinicians turn research questions into study protocols.
+- Working on methods to identify transitions in single-cell data and tissue regions in spatial transcriptomics data.
+
+## Industrial Visual Inspection
 
 *The Hong Kong Polytechnic University, Mar 2026 - Oct 2026*
 
-- Developed **EviComp** for reliable spatial evidence learning from heterogeneous industrial inspection annotations.
-- Designed **CrystalComp** for controlled compositional generalization and built **PGC-Agent** for uncertainty-gated, physics-grounded wafer inspection.
+- Studied how to recognize wafer defects from different types of inspection annotations and verify predictions using physical evidence.
 
-## Clinical-Dental AI and Computational Biology
-
-*Shanghai Ninth People's Hospital, Shanghai Jiao Tong University, May 2026 - present*
-
-- Co-developing **COMPASS** for evidence-grounded clinical research protocol design.
-- Co-developing **Bio-CPD** for critical transition detection in single-cell trajectories and **SpaGVAE** for spatial domain identification.
-- Co-developing **RePlan3D** and **SafePlan3D**, two multimodal AI systems for digital dentistry.
-
-## Auditable Affective Computing
+## Affective Computing
 
 *University College Dublin, Dec 2024 - Jun 2026*
 
-- Developed **EmoSense** and **SS-VLM**, combining facial expression recognition, spectral-symbolic evidence, retrieval grounding, and constrained report generation.
+- Developed **EmoSense** for facial expression recognition and retrieval-assisted reporting.

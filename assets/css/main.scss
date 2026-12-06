@@ -97,6 +97,18 @@ h1:before, .anchor:before {
     margin-top: -$scroll_offset;
 }
 
+.venue-label {
+    display: inline-block;
+    padding: .05em .4em;
+    background: #0b217a;
+    color: #fff;
+    font-family: $monospace;
+    font-size: .85em;
+    line-height: 1.25;
+    white-space: nowrap;
+    border-radius: 2px;
+}
+
 .badge {
     padding-left: 1rem;
     padding-right: 1rem;

@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Peiang (Ignatius) Miao"
-description              : "Evidence-grounded multimodal AI for industrial and clinical intelligence."
+description              : "Medical AI and extended reality (XR)."
 repository               : "Moonquakeyu/Moonquakeyu.github.io"
 google_scholar_stats_use_cdn : false
 
@@ -25,7 +25,7 @@ author:
   avatar           : "images/peiang-graduation.png"
   bio              : ""
   location         : "Hong Kong SAR"
-  employer         : "PolyU"
+  employer         : "Shanghai Ninth People's Hospital"
   pubmed           : 
   googlescholar    :
   email            : "peiang.miao@connect.polyu.hk"
